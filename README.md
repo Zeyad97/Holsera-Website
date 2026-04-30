@@ -351,6 +351,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Made with ❤️ by the Holsera Team**
+**Made with ❤️ by ZYAD**
 
 For questions or support, reach out through our website or GitHub repository.
